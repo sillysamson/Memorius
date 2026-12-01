@@ -1,0 +1,6 @@
+{
+  "appId": "com.synapse.memors",
+  "appName": "Memors",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#000000" }
+}
